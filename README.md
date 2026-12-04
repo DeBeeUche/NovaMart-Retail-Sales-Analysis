@@ -81,4 +81,4 @@ This project demonstrates the application of Excel, Python and Power BI in trans
 It also showcases practical skills in data cleaning, exploratory data analysis, data visualisation, KPI development and business intelligence reporting.
 
 **Project Type:** Data Analytics Capstone Project  
-**Business:** NovaMart Retail (Fictional)
+**Business:** NovaMart Retail 
