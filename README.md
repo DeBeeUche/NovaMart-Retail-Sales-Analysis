@@ -82,3 +82,12 @@ It also showcases practical skills in data cleaning, exploratory data analysis, 
 
 **Project Type:** Data Analytics Capstone Project  
 **Business:** NovaMart Retail (Fictional)
+
+## Repository Structure
+
+- `data/` – Cleaned Excel dataset.
+- `notebooks/` – Python analysis notebook.
+- `powerbi/` – Interactive Power BI dashboard.
+- `reports/` – Project documentation and presentation.
+- `visualizations/` – Seven Python charts.
+- `README.md` – Project overview and documentation.
